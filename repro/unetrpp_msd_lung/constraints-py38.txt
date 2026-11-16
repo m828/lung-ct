@@ -1,0 +1,12 @@
+# Upstream direct dependencies are installed from the pinned requirements.txt.
+# Legacy MedPy and scikit-image build metadata need pre-distutils-removal setuptools.
+setuptools==59.5.0
+wheel==0.38.4
+# Transitive libraries: avoid current APIs incompatible with 2021 torch/timm/batchgenerators.
+pillow==9.5.0
+imageio==2.19.3
+networkx==2.8.8
+packaging==23.2
+protobuf==3.20.3
+python-dateutil==2.8.2
+pytz==2022.7
